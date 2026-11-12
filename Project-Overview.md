@@ -43,18 +43,14 @@ There will be no shared materials at this point
 
 # Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+All project related code will be hosted at https://github.com/mikhailtchernychev-dev/aeld-final-project
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+There is no groups at this point
 
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+I am the only one who will be working on this project
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
