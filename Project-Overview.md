@@ -14,24 +14,34 @@ The first implementation shall use buildroot but I want to explore yocto option 
 
 # Hardware Platform
 
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+This should be running on generic Linux platform based on amd64 or arm64. For letter I plan to use RPi3/4 
+The list of the proposed hardware:
+* Garmin GPS receiver with RS-232 output and PPS output wired to pin 1 or other applicable pin (I have it in my possession)
+* Mini-PC like [Advantech UTX-3115](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,imageDocid:15192947816505298956,headlineOfferDocid:13886209736813824536,productDocid:13886209736813824536&q=product&sa=X&ved=2ahUKEwjzgqLA_IKYAxW7LUQIHUqbC3kQxa4PegoIAggACAAICxAB) or another OnLogic industrial PC.
+* RPI 3/4 boards
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+There is no need to borrow or purchase anything at least at this point.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+Linux Kernel serial port / PPS documentation and source code. It is planned to use it for reference with designing completely new module with no plans to borrow the code.
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+
+I plan to use aesdchar driver as a starting point for my module, as well as some implementation of the circular buffer.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+I plan to review / learn the following items:
+* Interrupt handling in Linux module.
+* Using monolithic clock in the Linux module
+
+Other items will be added as needed.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+
+There will be no shared materials at this point
 
 # Source Code Organization
-TBD: Modify the content below:
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
