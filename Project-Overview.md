@@ -7,7 +7,7 @@ New PPS device shall be able to use circular buffer to log times of hardware eve
 
 The motivation is to be able to obtain most accurate time stamps for serial data, which is broader topic, but logging interrupt times would be a good start.  In the past I faced the problem when RS-232 data had to be timestamped with most accurate precision.  If C user-space API is used to handle serial data there are inevitable and not well defined delays between when say CR character arrives on the serial wire and when the same character becomes available to the C program.  Ideally I want to be able to retrieve not only char data itself but also kernel-level time stamp for each char or for some of them (say for CR if dealing with ASCII data)
 
-![alt](pictures/diagram.svg)
+![diagram](pictures/diagram.svg)
 
 # Target Build System
 The first implementation shall use buildroot but I want to explore yocto option as well.
