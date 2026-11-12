@@ -17,3 +17,4 @@ Please use these status icons for the status column:
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_plus_sign:  | Mikhail              | [Getting GPS with PPS output to work](https://github.com/mikhailtchernychev-dev/aeld-final-project/issues/1)
 | Sprint 1     | :x:  | Mikhail              | [Verifying PPS operation](https://github.com/mikhailtchernychev-dev/aeld-final-project/issues/2)
+| Sprint 1     | :x:  | Mikhail              | [Setup embedded Linux box](https://github.com/mikhailtchernychev-dev/aeld-final-project/issues/3)
