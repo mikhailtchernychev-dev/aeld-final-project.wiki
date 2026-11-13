@@ -53,4 +53,5 @@ There is no groups at this point
 I am the only one who will be working on this project
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
+https://github.com/mikhailtchernychev-dev/aeld-final-project/wiki/Final-Project-Assignment-Schedule
